@@ -1,0 +1,4 @@
+
+ALTER TABLE insurers
+ADD COLUMN decision_remarks VARCHAR(1000) NULL,
+ADD COLUMN decision_at TIMESTAMP NULL;

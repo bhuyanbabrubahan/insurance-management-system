@@ -1,0 +1,17 @@
+package com.ims.product.enums;
+
+public enum ProductAuditAction {
+
+    PRODUCT_CREATED,
+    PRODUCT_UPDATED,
+
+    DOCUMENT_UPLOADED,
+    DOCUMENT_DELETED,
+
+    SUBMITTED_FOR_APPROVAL,
+    PRODUCT_APPROVED,
+    PRODUCT_REJECTED,
+
+    PRODUCT_ACTIVATED,
+    PRODUCT_DEACTIVATED
+}
